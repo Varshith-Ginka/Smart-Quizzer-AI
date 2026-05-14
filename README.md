@@ -312,15 +312,6 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 
 ---
 
-## 👤 Maintainer
-
-**Batchu Mamatha**
-
-- 🔗 GitHub: [@BatchuMamatha](https://github.com/BatchuMamatha)
-- 📧 Issues: [Report bugs or request features](https://github.com/BatchuMamatha/Smart-Quizzer-AI/issues)
-
----
-
 ## 🙏 Acknowledgments
 
 - Google Gemini AI for intelligent question generation
@@ -333,6 +324,6 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 
 **⭐ Star this repository if you find it helpful!**
 
-Made with ❤️ by Batchu Mamatha
+Made with ❤️ by Ginka Vashith
 
 </div>
